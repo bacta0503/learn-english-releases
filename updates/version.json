@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.4",
+  "versionCode": 6,
+  "versionName": "2.5",
   "apkUrl": "https://bacta0503.github.io/learn-english-releases/updates/learn-english.apk",
-  "sha256": "fac8856fbc4acc061d2689db1df14c688b2ac9698ec31e912b13e76b479d888a",
-  "notes": "Signed Android release 2.4 (build 5)."
+  "sha256": "ae4ee775d7766a1eabb027c59519dd36de33f6f4267d5d7a97584415274f2362",
+  "notes": "Signed Android release 2.5 (build 6)."
 }
